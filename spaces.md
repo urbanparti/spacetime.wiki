@@ -1,1 +1,1 @@
-spaces which utilize the space-time protocol.  e.g. Bushwick Generator, Memphis Co-working space, Williamsburg Hotel. 
+spaces which utilize the space-time protocol.  (e.g. Bushwick Generator, Memphis Co-working space, Williamsburg Hotel.)
