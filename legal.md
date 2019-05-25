@@ -1,6 +1,1 @@
-The wiki is broken down into:<br>
-* Protocol<br>
-* Spaces (ex. Bushwick Generator, Memphis co-working space, Williamsburg Hotel Library Bar)<br>
-* Hardware<br>
-* Legal<br>
-
+There are a variety of legal structures that co-exist with spatial usage.  Open Esquire (twitter: https://twitter.com/OpenESQ) and Urban Parti are partnering to make progress and we will be updating this page asap.  
