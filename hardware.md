@@ -1,6 +1,1 @@
-The wiki is broken down into:<br>
-* Protocol<br>
-* Spaces (ex. Bushwick Generator, Memphis co-working space, Williamsburg Hotel Library Bar)<br>
-* Hardware<br>
-* Legal<br>
-
+We would like to create or augment a hardware standard so that spaces can integrate the software protocol. 
