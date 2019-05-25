@@ -1,6 +1,1 @@
-The wiki is broken down into:<br>
-* Protocol<br>
-* Spaces (ex. Bushwick Generator, Memphis co-working space, Williamsburg Hotel Library Bar)<br>
-* Hardware<br>
-* Legal<br>
-
+spaces which utilize the space-time protocol.  e.g. Bushwick Generator, Memphis Co-working space, Williamsburg Hotel. 
