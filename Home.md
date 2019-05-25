@@ -16,3 +16,9 @@ The wiki is broken down into:<br>
 * Spaces <br>
 * Hardware<br>
 * Legal<br>
+
+Reason to believe: The idea of space as a service is a trillion dollar hashtag: https://www.propmodo.com/space-as-a-service-the-trillion-dollar-hashtag/
+
+There are dozens if not hundreds of group looking to solve this problem: https://spaceflow.io/en, https://spaceos.io/, https://basking.io/.  
+
+We believe, however, that there is the opportunity to create a more universal unit of account that represents nothing other than the value of the space.  Doing this is important for more of a consumer-centric modal of spatial ownership.  
