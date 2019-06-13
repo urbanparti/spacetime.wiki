@@ -11,10 +11,9 @@ This wiki contains a bare-bones overview of the protocol and suggests a framewor
 
 Although the denomination will be in STUs or a derivative thereof, the initial value will be set by the local instance.  
 
-The wiki is broken down into:<br>
+The wiki pages (righthand side) are broken down into:<br>
 * Protocol<br>
 * Spaces <br>
 * Hardware<br>
 * Legal<br>
-
-Please see the control panel on the righthand side.  
+ 
