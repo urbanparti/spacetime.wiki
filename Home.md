@@ -16,3 +16,5 @@ The wiki is broken down into:<br>
 * Spaces <br>
 * Hardware<br>
 * Legal<br>
+
+Please see the control panel on the righthand side.  
