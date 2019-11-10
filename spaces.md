@@ -8,5 +8,6 @@ www.rainbow.me for mobile wallet
 
 Uniswap Exchange Contract: https://etherscan.io/address/0xc0a47dfe034b400b47bdad5fecda2621de6c4d95
 
+Uniswap Add Liquidity Contract: http://uniswap.exchange/add-liquidity?token=0x07f9b3ba425cdb68f96147c7cd6a29dcd02a4b51
 
 
